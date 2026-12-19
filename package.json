@@ -44,7 +44,7 @@
     "date-fns": "^4.0.0",
     "editorjs-react-renderer": "^3.5.1",
     "eslint": "10.17.0",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.3",
     "lodash.debounce": "^4.0.8",
     "lucide-react": "^1.0.0",
     "nanoid": "^6.0.0",
