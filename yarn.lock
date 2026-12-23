@@ -278,9 +278,9 @@
     "@codexteam/icons" "^0.3.2"
 
 "@editorjs/paragraph@^2.9.0":
-  version "2.11.7"
-  resolved "https://registry.yarnpkg.com/@editorjs/paragraph/-/paragraph-2.11.7.tgz#156957112b4932bc4523476c613af874d73c58fc"
-  integrity sha512-qD6bbWvRc4VvP0mXDOm+hOhzzhUYR9ZjcAvgCuKWcCbUMpCvhVF1s8NX40zdjekPi6JEnuHTamCncTrSzVsVhw==
+  version "2.11.10"
+  resolved "https://registry.yarnpkg.com/@editorjs/paragraph/-/paragraph-2.11.10.tgz#0cafef43033825c450c78c79d2280475a33fb36d"
+  integrity sha512-kHtSK4R5b8VcZ9EIpPR4AKCqVIrI6dOdUjj9Ct58s2k8Bn9UDNR2561/pur4l8LqFW55P8g5EVcoOSM3sQZlWA==
   dependencies:
     "@codexteam/icons" "^0.0.4"
 
